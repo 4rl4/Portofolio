@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio Arla</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #f5f5f5;
+}
+
+/* HEADER */
+header {
+    background: url('https://i.pinimg.com/originals/91/1d/91/911d914aaf6194489a3f5626bed2bd3a.gif') no-repeat center;
+    background-size: cover;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+    position: relative;
+}
+
+header::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.4);
+}
+
+header h1, header p {
+    position: relative;
+    z-index: 1;
+}
+
+/* NAV */
+nav {
+    background: white;
+    padding: 10px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #6c63ff;
+    font-weight: bold;
+}
+
+/* SECTION */
+section {
+    padding: 40px 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* CARD */
+.card {
+    background: white;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+}
+
+/* BUTTON */
+.btn {
+    padding: 8px 16px;
+    background: white;
+    color: #6c63ff;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+/* ===== ABOUT BANNER ===== */
+.about-banner {
+    position: relative;
+    height: 340px;
+    border-radius: 25px;
+    overflow: hidden;
+    background: linear-gradient(135deg, #6c63ff, #8b5cf6);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    padding: 40px;
+}
+
+/* background bulat */
+.bg-circle {
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    background: rgba(255,255,255,0.15);
+    border-radius: 50%;
+    top: -80px;
+    left: -80px;
+}
+
+/* overlay biar teks kebaca */
+.about-banner::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to right, rgba(0,0,0,0.6), rgba(0,0,0,0.1));
+    z-index: 1;
+}
+
+/* content */
+.about-content {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    height: 100%;
+    max-width: 60%;
+}
+
+/* foto kamu */
+.profile-box {
+    background: rgba(255,255,255,0.2);
+    padding: 5px;
+    border-radius: 50%;
+    margin-right: 15px;
+}
+
+.profile-img {
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid white;
+}
+
+/* text */
+.text-box h1 {
+    color: white;
+    font-size: 26px;
+}
+
+.text-box p {
+    color: #e0e0ff;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+/* karakter */
+.character {
+    position: absolute;
+    right: -70px;
+    bottom: -20px;
+    height: 140%;
+    z-index: 1;
+    opacity: 0.9;
+    filter: drop-shadow(0 10px 20px rgba(0,0,0,0.5));
+}
+
+/* CONTACT */
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #6c63ff;
+    color: white;
+    margin-top: 40px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    .about-content {
+        max-width: 100%;
+    }
+
+    .character {
+        height: 110%;
+        opacity: 0.5;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Arla Berlianty</h1>
+    <p>Student | Design & Junior Programming</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#project">Project</a>
+    <a href="#pengalaman">Pengalaman</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2>Tentang Saya</h2>
+
+    <div class="about-banner">
+        <div class="bg-circle"></div>
+
+        <div class="about-content">
+            <div class="profile-box">
+                <img src="arla.jpg" class="profile-img">
+            </div>
+
+            <div class="text-box">
+                <h1>About Me </h1>
+                <p>
+                    Halo!! Saya Arla Berlianty,siswa SMKN 6 Kota Tangerang Selatan miliki minat di bidang pengembangan website serta desain. Saat ini saya belajar membuat website menggunakan HTML, CSS, dan PHP, serta mulai mengenal Node.js. Saya juga senang menggambar dan menggabungkan kreativitas desain dengan kemampuan coding.
+                </p>
+                
+            </div>
+        </div>
+
+        <img src="art.png" class="character">
+    </div>
+</section>
+
+<!-- PROJECT -->
+<section id="project">
+    <h2>Project</h2>
+
+    <div class="card">
+        <h3>Desain Cover</h3>
+        <p>Desain cover yang pernah aku buat.</p>
+        <a href="https://drive.google.com" target="_blank" class="btn">Lihat</a>
+    </div>
+
+    <div class="card">
+        <h3>Website Sederhana</h3>
+        <p>Project HTML pertama aku.</p>
+        <a href="https://4rl4.github.io/webarla.github.io/" target="_blank" class="btn">Lihat</a>
+    </div>
+
+    <div class="card">
+        <h3>Website Multipage</h3>
+        <p>Project website template.</p>
+        <a href="https://4rl4.github.io/My-Project/" target="_blank" class="btn">Lihat</a>
+    </div>
+</section>
+
+<!-- PENGALAMAN -->
+<section id="pengalaman">
+    <h2>Pengalaman</h2>
+    <div class="card">
+        <p>Magang di PT Aura Redision Technologies</p>
+        <p>Kelas industry sebagai junior backend</p>
+        <p>Mengikuti kegiatan pemimpin.id community</p>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2>Kontak</h2>
+    <div class="card contact-grid">
+        <div>
+            <h4>Whatsapp</h4>
+            <p>+62 889-7546-6588</p>
+        </div>
+        <div>
+            <h4>Instagram</h4>
+            <p><a href="https://www.instagram.com/iamstilastray" target="_blank">@iamstilastray</a></p>
+        </div>
+        <div>
+            <h4>Email</h4>
+            <p>arlaberlianty888@gmail.com</p>
+        </div>
+        <div>
+            <h4>Alamat</h4>
+            <p>Jl. Pesantren Kampung Jelupang, Tangerang Selatan</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Arla Berlianty</p>
+</footer>
+
+</body>
+</html>
